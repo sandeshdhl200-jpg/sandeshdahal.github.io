@@ -1,0 +1,130 @@
+/* Sandesh Dahal - CSS File */
+/* Last Updated: April 23, 2026 3:45 PM */
+
+/* Page background color */
+body {
+    background-color: #eef3f7;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    font-size: 18px;
+    color: #222;
+    margin: 20px;
+}
+
+/* H1 headers color, size, and fonts */
+h1 {
+    color: #2c3e50;
+    font-size: 2em;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+/* H2 headers color, size, and fonts */
+h2 {
+    color: #d35400;
+    font-size: 1.5em;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+/* Body and paragraph text color, size, and fonts */
+p {
+    color: #222;
+    font-size: 18px;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+/* Link colors - normal state */
+a:link {
+    color: #1a237e;
+    text-decoration: none;
+}
+
+/* Link colors - visited state */
+a:visited {
+    color: #4a148c;
+}
+
+/* Link colors - hover state */
+a:hover {
+    color: #c0392b;
+    text-decoration: underline;
+}
+
+/* Link colors - active/clicked state */
+a:active {
+    color: #e67e22;
+}
+
+/* Center the logo - ADDED */
+.logo-center {
+    text-align: center;
+    margin: 20px 0;
+}
+
+/* Image container styling - ADDED */
+.image-container {
+    margin: 15px 0;
+}
+
+/* Navigation styling - ADDED */
+nav {
+    background-color: #d5e8f0;
+    padding: 10px;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+nav h1 {
+    font-size: 24px;
+    margin: 0 0 10px 0;
+    color: #2c3e50;
+}
+
+nav ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+nav li {
+    margin: 5px 0;
+}
+
+/* Section spacing - ADDED */
+section {
+    margin: 30px 0;
+    padding: 10px 0;
+}
+
+/* Container for grid - FIXED to 2 columns as per instruction */
+.container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin: 20px 0;
+}
+
+/* Each grid tile */
+.grid-tile {
+    border: 2px solid #2c3e50;
+    border-radius: 10px;
+    padding: 15px;
+    background-color: rgba(52, 152, 219, 0.3);
+    transition: all 0.3s ease;
+}
+
+/* Hover state for each grid tile - darker than normal (RGB + transparency) */
+.grid-tile:hover {
+    background-color: rgba(41, 128, 185, 0.7);
+    border-color: #1a5276;
+}
+
+/* Grid tile heading styling - ADDED */
+.grid-tile h2 {
+    font-size: 1.2em;
+    margin-top: 0;
+    color: #2c3e50;
+}
+
+/* Grid tile paragraph styling - ADDED */
+.grid-tile p {
+    font-size: 16px;
+    margin-bottom: 0;
+}
